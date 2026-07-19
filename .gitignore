@@ -1,0 +1,23 @@
+# 构建产物
+build/
+bin/
+*.exe
+*.o
+*.obj
+*.out
+*.png
+
+# 输出目录（但保留 .m 数据文件）
+output/*
+!output/*.m
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# 系统文件
+.DS_Store
+Thumbs.db
